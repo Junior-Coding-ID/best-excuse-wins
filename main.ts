@@ -1,4 +1,4 @@
-// best-excuse-one-line-v2 — main.ts (chunk 1)
+// best-excuse-wins — main.ts (chunk 1)
 // Reads entry.txt (same directory as this script) and prints it verbatim.
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
