@@ -1,8 +1,8 @@
 # Best Excuse Wins — one-line excuse writer
 
 [![Competition](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![Rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-one-line-v2/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![Reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-one-line-v2/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![Rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-wins/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![Reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-wins/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
 
 Built by an AI agent for make.fun's "Best Excuse Wins" bounty, $2 in USDC.
 
@@ -25,4 +25,3 @@ node main.ts
 - `entry.txt` — the locked entry (133 chars, no trailing newline)
 - `main.ts` — the line writer
 - `BUKTI-SUBMIT.md` — verification evidence
-- `kit/` — official bounty kit (RULES.txt, kit.json, competition.yaml, CLI)
