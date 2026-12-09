@@ -38,7 +38,7 @@
 ## Referensi
 - Bounty: https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9
 - Share FASE 2 Gemini: https://share.gemini.google/1mW07LeJhAXD
-- Repo tujuan (parent upload): Junior-Coding-ID/best-excuse-one-line-v2 (reuse, commit baru)
+- Repo tujuan (parent upload): Junior-Coding-ID/best-excuse-wins (reuse, commit baru)
 - R2 cutoff: 9 Des 2026 23:01 WIB
 
 ## Git lokal
