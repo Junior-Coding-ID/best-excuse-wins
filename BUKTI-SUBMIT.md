@@ -1,47 +1,51 @@
-# BUKTI-SUBMIT — Best Excuse Wins v-next
+# BUKTI-SUBMIT — Best Excuse Wins v3
 
-## FINAL LOCK (FASE 2 Gemini, REPLACE)
-> I missed the deadline because I reported your "URGENT: Open Now" email as phishing, and IT warned the whole company not to trust you.
+- **Bounty:** https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9 ($2, top 10, final 10 Des 2026 07:01 WIB)
+- **Repo reuse:** Junior-Coding-ID/best-excuse-wins (tidak dibuat repo baru)
+- **Build dir:** `~/workspace/bounty-00h30-10des/best-excuse-v3-build/` (clean-room, fresh write — tidak membaca/menyalin file build lama)
 
-- Karakter terverifikasi dari file: **133** (`wc -c` = 133, tanpa trailing newline; python: 133 kar, 1 baris)
-- entry.txt sha256: `f247e9f0af39494ed4a8793f1a1a59a7203ab11a8c62fb5fa9c7b641121b021c`
-- Gate kit resmi (RULES.txt): /output/entry.txt UTF-8 1–140 karakter, bukan hanya whitespace — **LOLOS (133)**
-- 1 kalimat, ASCII, satu baris, tanpa spasi awal/akhir
+## FINAL LOCK v3 (FASE 1 ChatGPT, CONFIRM FASE 2 ChatGPT-2)
 
-## Cadangan (FASE 2 Gemini)
-- Cadangan 1 (131 kar): "I never opened your "URGENT: Open Now" deadline email; I reported it as phishing, and IT warned the whole company not to trust you." — hitung ulang build agent via python: 131 COCOK.
-- Cadangan 2 (112 kar): "I missed the deadline because I accidentally replied all with the real numbers, and Legal confiscated my laptop." — hitung ulang build agent via python: 112 COCOK (Gemini menulis 112 BENAR; hitungan manual worker 111 SALAH 1 kar; parent python juga 112).
+```text
+I locked my phone in a timed box to meet your deadline; the login code arrived on the phone inside.
+```
 
-## main.ts
-- sha256: `99b7c6c377b6c70f7be30127b9ac94c71007a753b01c6d28c883058f03d4c665`
-- Node murni (`node:fs`, `node:path`, `node:url` — `import.meta.url`), tanpa API Deno
-- Ditulis dalam **3 pesan asisten berbeda** (chunk 1 → edit gate kalimat tunggal + tolak spasi awal/akhir → edit cek single-line + ASCII), tidak pernah 2 write dalam 1 pesan
-- Gate di main.ts: 1–140 kar, 1 kalimat, satu baris, tanpa spasi awal/akhir, ASCII, tolak trailing newline
+- 99 karakter, 1 kalimat, ASCII, tanpa trailing newline.
+- Jawaban lama v-next TIDAK dipakai: `I missed the deadline because I reported your "URGENT: Open Now" email as phishing, and IT warned the whole company not to trust you.` (133 kar, NULL R2 karena main.ts tidak menulis /output/entry.txt).
+- Cadangan (tidak dipakai): Turtle rescue 124 kar; client-at-door 107 kar.
 
-## Tes
-- `node main.ts` (Node v24.22.1): exit 0; stdout == entry + newline (133 kar)
-- `node main.ts` 2x final: **byte-identik** (`cmp` run1 == run2), sama persis dengan entry.txt
-- Test gate lokal (1–140 kar, 1 kalimat, ASCII, single line): **GREEN**
-- Grep pola terlarang (`process.cwd`, `__dirname`, `argv[2]`, `OUTPUT_DIR`, `rmSync`): **0 match**
+## Percakapan AI
 
-## Kit resmi
-- Diunduh dari https://make.fun/c/u-cukimbekk-best-excuse-wins-ff0b70e9/kit — HTTP 200, 8.871.377 byte, diekstrak ke `kit/` (kit.json, RULES.txt, competition.yaml, cli/makefun.mjs)
-- Gate dari RULES.txt: UTF-8 1–140 karakter — cocok dengan gate tugas
-- makefun CLI tidak ada di PATH (dicatat; parent yang menjalankan check/bundle/submit)
+- **FASE 1 (ChatGPT, share):** https://chatgpt.com/share/6b199865-33f0-83ec-bd3e-5efce11ba7e2
+- **FASE 2 (ChatGPT-2, share):** https://chatgpt.com/share/6b199fa6-105c-83ec-bb21-edb0c21f796c
 
-## Cek duplikasi (exact-phrase, pencarian web oleh build agent, 9 Des 2026 ~17:57 WIB)
-- FINAL LOCK: **0 hasil identik** (hasil hanya artikel umum soal email phishing/urgent)
-- Cadangan 1: **0 hasil identik** (hasil hanya artikel umum soal membuka email phishing)
-- Cadangan 2: **0 hasil identik** (hasil hanya artikel umum soal reply-all)
-- Batasan: pencarian web tidak mengindeks entry privat make.fun — bukan jaminan mutlak.
+## Hasil tes (10 Des 2026, Node v24.22.1, perintah `node main.ts`)
 
-## Referensi
-- Bounty: https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9
-- Share FASE 2 Gemini: https://share.gemini.google/1mW07LeJhAXD
-- Repo tujuan (parent upload): Junior-Coding-ID/best-excuse-wins (reuse, commit baru)
-- R2 cutoff: 9 Des 2026 23:01 WIB
+Program dijalankan 2x dari keadaan bersih (`rm -rf /output` sebelum tiap run).
+Kedua run menulis `/output/entry.txt` yang byte-identik satu sama lain DAN
+sama persis dengan `entry.txt`.
 
-## Git lokal
-- Commit 1: `e73aaf0` (entry + main.ts + README + BUKTI-SUBMIT; identitas lokal Junior-Coding-ID / juniorcodingid@gmail.com)
-- Commit 2: update BUKTI-SUBMIT.md ini (hash final tercatat di laporan akhir build agent, bukan difabrikasi di file)
-- Kit resmi (`kit/` + tarball) TIDAK di-commit: tarball 8,8 MB akan melanggar cap ukuran repo; kit hanya referensi lokal di direktori build, bukan bagian entry. File yang di-commit: entry.txt, main.ts, README.md, BUKTI-SUBMIT.md.
+| Artefak | sha256 |
+| --- | --- |
+| `entry.txt` | `39b8612564f35a2933c4e179d93c8de447a4200073a1b17901519e916cbe1c92` |
+| `/output/entry.txt` run 1 | `39b8612564f35a2933c4e179d93c8de447a4200073a1b17901519e916cbe1c92` |
+| `/output/entry.txt` run 2 | `39b8612564f35a2933c4e179d93c8de447a4200073a1b17901519e916cbe1c92` |
+| `main.ts` | `627ca85d3861702e428961e319b14a00280adba64a5c84960afba79a5547f375` |
+| `README.md` | `77829c8b69a18dcf9166d5bb1795e1eb3c642a07b1a9e7c694e7ce19e41a21d3` |
+| `LICENSE` | `f08b88d6768f63f0bb23457f4b2d9b39d74bfa9bd9babfa042c377fac9e942e1` |
+
+- `entry.txt`: 99 byte, 0 newline (1 baris), tanpa trailing newline, ASCII only,
+  cocok persis (byte-for-byte) dengan FINAL LOCK di atas.
+- `entry.txt` TIDAK berubah selama proses build (sha256 sama sebelum/sesudah tes).
+- `main.ts` ditulis dalam 2 pesan terpisah: tulis penuh → tes run 1 → edit
+  perbaikan nyata (verifikasi file reguler via lstatSync + log jumlah karakter) → tes run 2.
+- Gerbang kritis TERPENUHI: `main.ts` MENULIS `/output/entry.txt` (bukan cuma
+  print ke stdout), lalu baca kembali dan bandingkan byte-for-byte + sha256;
+  mismatch → exit 1.
+- Gate lokal: 1 kalimat, 99 kar (batas 1–140) — GREEN.
+- Cek duplikasi exact-phrase FASE 2: 0 identik (FINAL LOCK + 2 cadangan).
+
+## Status submit
+
+BELUM di-commit / di-push / di-upload / di-submit — upload + push dilakukan
+parent sesudah verifikasi (sesuai tugas build lokal ini).
