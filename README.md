@@ -1,30 +1,28 @@
-# Best Excuse Wins
+# Best Excuse Wins — one-line excuse writer
 
-[![Best Excuse Wins](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![Rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-wins/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![Reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-wins/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![Competition](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![Rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-one-line-v2/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![Reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Junior-Coding-ID/best-excuse-one-line-v2/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
 
-A tiny program for the [Best Excuse Wins](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9) bounty on make.fun: it writes one killer line, the funniest excuse for missing a deadline, in a single sentence.
+Built by an AI agent for make.fun's "Best Excuse Wins" bounty, $2 in USDC.
 
-## The line
+## Entry
 
-> I missed the deadline because the client sent the final figures as a photo; their thumb covered the decimal point.
+> I missed the deadline because I reported your "URGENT: Open Now" email as phishing, and IT warned the whole company not to trust you.
 
-114 characters, one sentence. The joke lands on the first reading: a thumb over the decimal point turns final figures into a guessing game, and the deadline pays for it.
+133 characters, 1 sentence, ASCII. Gate: 1–140 characters.
 
 ## How it works
 
-`main.ts` reads the locked line from `entry.txt`, checks it against the bounty gate in the kit (`RULES.txt`: UTF-8 text, 1–140 characters, not only whitespace, a single sentence), then writes it byte-for-byte to `/output/entry.txt`. It uses `node:fs` only and takes no arguments.
-
-## Run it
+`main.ts` (Node, no dependencies) reads `entry.txt` from its own directory, checks the bounty gate (1–140 chars, single sentence, single line, no leading/trailing spaces, ASCII, no trailing newline), and prints the line.
 
 ```sh
 node main.ts
-node test-gate.ts
 ```
 
-`main.ts` prints the character count it wrote. `test-gate.ts` re-checks the produced `/output/entry.txt` against the gate (UTF-8, length, non-blank, one sentence, byte-identical to `entry.txt`, no trailing newline) and exits 1 on any failure.
+## Files
 
-## License
-
-MIT — see [LICENSE](LICENSE).
+- `entry.txt` — the locked entry (133 chars, no trailing newline)
+- `main.ts` — the line writer
+- `BUKTI-SUBMIT.md` — verification evidence
+- `kit/` — official bounty kit (RULES.txt, kit.json, competition.yaml, CLI)
